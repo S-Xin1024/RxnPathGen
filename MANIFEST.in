@@ -1,0 +1,14 @@
+include README.md
+include README.zh-CN.md
+include LICENSE
+include NOTICE.md
+include pyproject.toml
+recursive-include docs *.md *.json
+recursive-include examples *.json *.csv *.py
+recursive-include tests *.py
+recursive-include tools *.py
+recursive-include src/co2rr_network/resources *.json
+recursive-include src/co2rr_network/_vendor *.py *.md *.json *.yml *.yaml *.pt LICENSE
+prune src/co2rr_network/_vendor/fairchem/core/fine-tuning
+global-exclude *.py[cod]
+global-exclude events.out.tfevents.*
