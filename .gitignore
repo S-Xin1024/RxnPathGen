@@ -7,3 +7,4 @@ output/
 logs/
 fine-tuning/
 events.out.tfevents.*
+~$*

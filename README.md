@@ -147,6 +147,8 @@ co2rr network examples/full_catalog/network.json
 
 The `synthetic`/`DEMO` energies are generated solely to demonstrate the software and are not research results.
 
+User-supplied Cu(100) and Cu(111) energetic workbooks are available in [`data/co2rr/`](data/co2rr/README.md), with worksheet and column descriptions. These repository datasets are separate from the synthetic examples and are not installed with the Python package.
+
 ## Local FAIR-Chem source
 
 The locally supplied historical FAIR-Chem variant is included under `src/co2rr_network/_vendor/fairchem/`. Its numerical implementation is retained; internal module references and dynamic module discovery were adapted to the private namespace.

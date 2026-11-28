@@ -147,6 +147,8 @@ co2rr network examples/full_catalog/network.json
 
 标为 `synthetic`／`DEMO` 的能量仅用于演示软件流程，不代表研究结果。
 
+用户提供的 Cu(100) 和 Cu(111) 能量工作簿位于 [`data/co2rr/`](data/co2rr/README.md)，附有工作表和字段说明。这些仓库数据与合成示例分别保存，不随 Python 软件包安装。
+
 ## 本地 FAIR-Chem 源码
 
 本地提供的历史 FAIR-Chem 修改版位于 `src/co2rr_network/_vendor/fairchem/`。数值实现保留，内部模块引用和动态模块发现已适配私有命名空间。
